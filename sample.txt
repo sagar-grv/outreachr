@@ -1,0 +1,31 @@
+Sagar Gurav
+LLM Applications, Python & Full-Stack Projects
+sagargurav1812@gmail.com | github.com/sagar-grv | linkedin.com/in/sagargrv
+
+PROFESSIONAL SUMMARY
+B.Tech AI & ML student and current co-developer at College Circle AI. Builds academic and AI-assisted applications with Python, FastAPI, React and SQL.
+
+SKILLS
+AI & retrieval: LLM APIs, RAG, LangGraph, prompt engineering, source-grounded answers
+Programming & data: Python, SQL, PostgreSQL, MongoDB; structured data validation
+Full-stack & APIs: React, TypeScript, FastAPI, REST APIs, Pydantic, JSON
+Testing & delivery: Git, GitHub, schema validation, API testing, technical documentation
+
+SELECTED FULL-STACK & AI PROJECTS
+Campus AI | Document ingestion & retrieval-assisted answers
+• Built a placement-information application with document ingestion, structured extraction and retrieval-assisted answers with source citations.
+• Integrated a React interface with FastAPI and MongoDB for record exploration and streaming LLM responses.
+AwaazLedger | UPI dispute-handling hackathon prototype
+• Built a FastAPI and React/TypeScript hackathon prototype for UPI dispute handling, using simulated banking and payment-ledger data.
+• Implemented three-way reconciliation across mock ledger clients, with audit records and human-supervisor escalation workflows.
+Project Lifeline | Payment-recovery & LLM API prototype
+• Built FastAPI/PostgreSQL flows for signed test-mode webhooks, recovery actions and audit logs.
+• Integrated local Ollama inference with deterministic fallbacks.
+
+EXPERIENCE
+Co-Developer | College Circle AI | 2026 - Present
+Student Placement Coordinator | NMIMS MPSTME | Jan 2026 - Present
+
+EDUCATION
+SVKM's NMIMS MPSTME, Shirpur | B.Tech, Artificial Intelligence & Machine Learning
+Jul 2023 - Aug 2027 (Expected)
